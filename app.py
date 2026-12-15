@@ -38,7 +38,7 @@ st.sidebar.caption(
 # Homepage introduction
 # ---------------------------------
 
-st.title("Action potential explorer")
+st.title("NeuroPulse")
 
 st.caption(
     "Explore how sodium and potassium conductance "
@@ -172,5 +172,5 @@ st.write(
 )
 
 st.caption(
-    "Action Potential Explorer | Interactive computational neuroscience project"
+    "NeuroPulse \| Interactive computational neuroscience laboratory"
 )
