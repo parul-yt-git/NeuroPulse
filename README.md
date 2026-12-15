@@ -121,27 +121,31 @@ NeuroPulse/
     └── visualizations.py
 ```
 
-## Installation and Setup
+## Installation
 
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/parul-yt-git/NeuroPulse.git
 cd NeuroPulse
 ```
 
 ### 2. Create a virtual environment
 
 ```bash
-python -m venv .venv
+python -m venv venv
 ```
 
 ### 3. Activate the environment
 
-For Windows:
-
+**Windows:**
 ```bash
-.venv\Scripts\activate
+venv\Scripts\activate
+```
+
+**macOS / Linux:**
+```bash
+source venv/bin/activate
 ```
 
 ### 4. Install dependencies
@@ -150,13 +154,13 @@ For Windows:
 pip install -r requirements.txt
 ```
 
-### 5. Run the application
+### 5. Run NeuroPulse
 
 ```bash
 streamlit run app.py
 ```
 
-The application will open in your web browser.
+The application will open in your browser at the local address displayed in the terminal.
 
 ## Jupyter Notebook
 
