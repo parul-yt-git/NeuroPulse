@@ -12,7 +12,7 @@ from src.simulator import run_simulation
 # ---------------------------------
 
 st.set_page_config(
-    page_title="Action Potential Explorer",
+    page_title="NeuroPulse",
     layout="wide",
     initial_sidebar_state="expanded"
 )
