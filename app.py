@@ -24,7 +24,7 @@ apply_theme()
 # Sidebar
 # ---------------------------------
 
-st.sidebar.title("Action potential explorer")
+st.sidebar.title("NeuroPulse")
 st.sidebar.caption("Computational neuroscience")
 
 st.sidebar.divider()
