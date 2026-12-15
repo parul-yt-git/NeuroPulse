@@ -16,6 +16,23 @@ Users can modify simulation parameters, observe changes in membrane potential, i
 
 The project combines computational modelling with interactive visualisation and educational tools to make fundamental concepts in cellular neuroscience easier to explore.
 
+
+
+## Application Screenshots
+
+### NeuroPulse Homepage
+![NeuroPulse Homepage](assets/homepage.png)
+
+### Neuron Laboratory
+![Neuron Laboratory](assets/neuron-laboratory.png)
+
+### Scientific Analysis
+![Scientific Analysis](assets/scientific-analysis.png)
+
+### Digital Lab Notebook
+![Digital Lab Notebook](assets/digital-lab-notebook.png)
+
+
 ## Features
 
 The website contains ten interactive sections:
